@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const line =
-  "3 a.m.: I light up, you freeze, fork in half your daughter's birthday cake — 'just evening it out'; blame the dog at breakfast: alibi, lawyer, no fork.";
+  "3 a.m.: I snap on, you freeze, fork in your daughter's last birthday-cake slice — 'just evening the frosting.' Breakfast: you blame the dog, who lacks thumbs.";
 
 if (line !== line.trim() || line.includes("\n") || line.includes("\r")) {
   throw new Error("Entry must be a single trimmed line.");

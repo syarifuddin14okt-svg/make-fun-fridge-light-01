@@ -2,11 +2,11 @@
 
 # Your Fridge Light Saw Everything at 3 A.M.
 
-> 3 a.m.: I light up, you freeze, fork in half your daughter's birthday cake — 'just evening it out'; blame the dog at breakfast: alibi, lawyer, no fork.
+> 3 a.m.: I snap on, you freeze, fork in your daughter's last birthday-cake slice — 'just evening the frosting.' Breakfast: you blame the dog, who lacks thumbs.
 
 ## Why it works
 
-The light narrates its own moment — it lights up, the eater freezes — over a concrete leftover, half a daughter's birthday cake, fork already in. The mumbled excuse, "just evening it out," is exactly what someone says mid-bite. The blame is assigned to the dog at breakfast, and the last clause turns it: the dog has an alibi and a lawyer, and — unlike the person holding one — no fork.
+The light narrates its own moment — it snaps on, the eater freezes — over a concrete leftover, the last slice of a daughter's birthday cake, fork already in. The mumbled excuse, "just evening the frosting," is exactly what someone says mid-bite. The blame is assigned to the dog at breakfast, and the last clause turns it: the dog lacks thumbs.
 
 ## Run
 
